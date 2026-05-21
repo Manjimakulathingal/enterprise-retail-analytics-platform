@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: stg_customers
+    columns:
+      - name: CUSTOMER_ID
+        tests:
+          - unique
+          - not_null
+
+      - name: COUNTRY_name
+        tests:
+          - not_null
